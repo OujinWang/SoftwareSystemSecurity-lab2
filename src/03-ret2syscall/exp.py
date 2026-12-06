@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 from pwn import *
 
 context.binary = elf = ELF("./rop")
